@@ -1,6 +1,4 @@
- 
 
- 
 Table of Contents
 I.	Executive Summary	2
 Objectives
@@ -129,6 +127,6 @@ Begin exploring other AI topics such as reinforcement learning
 	This token (PRX) is not a security and does not grant access to ownership or profit sharing of the business this is a mere token currency to raise funds for a project, this is typical for the majority of token sales even the ones that raise a significant amount of funds.For legal reasons we re asking US residents including entitles to omit the token sale. investor. This Initial Coin Offering is about products, not equities. The blockchain industry is a new industry and may contain technological, policy and market risks. Please note that this is a mere draft of our project and that some ideas are subject to change depending on future goals, funds raised and our eagerness to experiment. We want to make this a long-term business and even though we are not allowed to issue stock we are implementing the token in our platform for discounts and incentives to users in order to continue raising the token value.  We also have plans to raise traditional funding such as Venture Capital at later times. 
 	
 
-
+_Parollax Whitepaper version 1.0_
 
 
